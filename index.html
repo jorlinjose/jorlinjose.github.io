@@ -3,162 +3,211 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <meta name="description" content="Jorlin / Jorlin Jose, Doctoral Researcher at IIST, Thiruvananthapuram. Specializing in Digital Humanities, Shakespeare Studies, and Cultural Studies.">
     <meta name="keywords" content="Jorlin, Jorlin Jose, Digital Humanities, Shakespeare Studies, IIST, Cultural Studies, Academic Portfolio">
     <meta name="author" content="Jorlin Jose">
+    <meta name="theme-color" content="#9A3324">
 
     <meta name="google-site-verification" content="YSP3q2SZaWzI5yIbnlaSOoDmGoOolpTOVDfS8rQ7piY" />
     <meta name="google-site-verification" content="96yDOYK2U2y-hpVOCBI_eiRWf03Uw2prYcWbsc90pNU" />
     <link rel="canonical" href="https://jorlin.in/" />
 
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jorlin Jose — Digital Humanities & Shakespeare Studies">
+    <meta property="og:description" content="Doctoral Researcher at IIST, Thiruvananthapuram. Digital Humanities, Shakespeare Studies, and Cultural Studies.">
+    <meta property="og:url" content="https://jorlin.in/">
+    <meta property="og:image" content="https://jorlin.in/0058.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jorlin Jose">
+    <meta name="twitter:description" content="Doctoral Researcher, Digital Humanities & Shakespeare Studies, IIST Thiruvananthapuram.">
+    <meta name="twitter:image" content="https://jorlin.in/0058.jpg">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
 
     <title>Jorlin Jose</title>
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Merriweather:ital,wght@0,300;0,700;1,300&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        /* --- CSS VARIABLES --- */
+        
         :root {
-            --bg-color: #f8f9fa;
-            --text-color: #2c3e50;
-            --accent-color: #2c3e50; /* Navy Blue */
-            --highlight-color: #c0392b; /* Academic Red/Rust */
-            --code-font: 'Fira Code', monospace;
-            --body-font: 'Inter', sans-serif;
-            --serif-font: 'Merriweather', serif;
+            --paper: #E9EBE6;
+            --surface: #F5F6F2;
+            --ink: #1C1E1B;
+            --ink-soft: #56594F;
+            --rubric: #9A3324;
+            --highlighter: #C9CE3F;
+            --thread: #2F5D62;
+            --line: #D4D7CD;
+
+            --font-display: 'Libre Caslon Display', serif;
+            --font-heading: 'Libre Caslon Text', serif;
+            --font-body: 'IBM Plex Sans', sans-serif;
+            --font-mono: 'IBM Plex Mono', monospace;
         }
 
-        /* --- RESET & BASE STYLES --- */
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: var(--body-font);
-            line-height: 1.7;
-            color: var(--text-color);
-            background-color: var(--bg-color);
+
+        @media (prefers-reduced-motion: no-preference) {
+            html { scroll-behavior: smooth; }
         }
-        a { text-decoration: none; color: var(--accent-color); transition: 0.3s; }
-        a:hover { color: var(--highlight-color); }
-        
-        /* --- LAYOUT UTILITIES --- */
-        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
-        section { padding: 60px 0; border-bottom: 1px solid #e0e0e0; }
-        
-        /* --- NAVIGATION BAR --- */
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; scroll-behavior: auto !important; }
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-weight: 300;
+            line-height: 1.7;
+            color: var(--ink);
+            background: var(--paper);
+        }
+
+        a { color: var(--thread); text-decoration: none; transition: color .2s ease; }
+        a:hover { color: var(--rubric); }
+        :focus-visible { outline: 2px solid var(--rubric); outline-offset: 3px; }
+
+        .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+        section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+
+        h1, h2, h3 { color: var(--ink); font-weight: 400; }
+        h2 { font-family: var(--font-heading); font-size: 1.9rem; margin-bottom: 8px; }
+        h3 { font-family: var(--font-heading); font-size: 1.1rem; font-weight: 700; line-height: 1.4; }
+
+        .eyebrow {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            color: var(--rubric);
+            margin-bottom: 10px;
+        }
+
+        .section-intro { color: var(--ink-soft); max-width: 60ch; margin-top: 6px; margin-bottom: 36px; }
+
+        /* --- HEADER / HERO --- */
+        .site-header { background: var(--surface); padding-bottom: 56px; border-bottom: 1px solid var(--line); }
+
         .top-nav {
             display: flex;
             justify-content: flex-end;
-            padding-top: 20px;
-            font-family: var(--code-font);
-            font-size: 0.9rem;
+            gap: 26px;
+            padding-top: 26px;
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            letter-spacing: .04em;
+            text-transform: uppercase;
         }
-        .top-nav a {
-            margin-left: 30px;
-            color: #666;
-            font-weight: 600;
-            position: relative;
-        }
-        .top-nav a:hover { color: var(--highlight-color); }
-        
-        /* --- TYPOGRAPHY --- */
-        h1, h2, h3 { font-family: var(--serif-font); color: var(--accent-color); }
-        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-        h2 { font-size: 1.8rem; margin-bottom: 1.5rem; border-left: 4px solid var(--highlight-color); padding-left: 15px; }
-        h3 { font-size: 1.2rem; font-weight: 700; }
-        
-        /* --- HEADER SECTION --- */
-        header {
-            padding: 40px 0 80px;
-            text-align: center;
-            background: #fff;
-        }
+        .top-nav a { color: var(--ink-soft); font-weight: 500; }
+        .top-nav a:hover { color: var(--rubric); }
+
+        .hero { text-align: center; padding-top: 40px; }
+
         .profile-img {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            background-color: #ddd;
-            margin: 20px auto 20px;
+            width: 140px;
+            height: 140px;
             object-fit: cover;
-            border: 3px solid var(--bg-color);
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border: 3px solid var(--rubric);
+            border-radius: 4px;
+            background: var(--line);
+            margin-bottom: 24px;
         }
-        .social-links { margin-top: 20px; }
-        .social-links a { margin: 0 10px; font-size: 1.5rem; color: #555; }
-        
-        /* --- ABOUT TAGS --- */
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            letter-spacing: .01em;
+        }
+
+        .hero-sub {
+            font-family: var(--font-mono);
+            font-size: 0.9rem;
+            color: var(--ink-soft);
+            letter-spacing: .03em;
+            margin-top: 10px;
+        }
+
+        .social-links { margin-top: 22px; display: flex; justify-content: center; gap: 22px; }
+        .social-links a { font-size: 1.3rem; color: var(--ink); }
+        .social-links a:hover { color: var(--rubric); }
+
+        /* --- ABOUT --- */
+        .about-text p + p { margin-top: 14px; }
+        .about-text { max-width: 66ch; }
+
+        .tag-row { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; }
         .tag {
-            display: inline-block;
-            font-size: 0.75rem;
-            padding: 3px 8px;
-            margin-right: 5px;
-            background: #e1e8ed;
-            border-radius: 15px;
-            font-family: var(--code-font);
-            color: #333;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            padding: 5px 12px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            color: var(--ink-soft);
+            text-transform: uppercase;
+            letter-spacing: .05em;
         }
 
         /* --- MODULAR ARCHIVE --- */
         .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
 
         .chip {
-            font-family: var(--code-font);
+            font-family: var(--font-mono);
             font-size: 0.75rem;
             letter-spacing: .05em;
             text-transform: uppercase;
             padding: 8px 16px;
-            border: 1px solid #e0e0e0;
-            border-radius: 25px;
-            background: #fff;
-            color: #555;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--surface);
+            color: var(--ink-soft);
             cursor: pointer;
-            transition: all .2s ease;
+            transition: border-color .2s ease, background .2s ease, color .2s ease;
         }
-        .chip:hover { border-color: var(--highlight-color); color: var(--accent-color); }
+        .chip:hover { border-color: var(--rubric); color: var(--ink); }
         .chip.active {
-            background: var(--highlight-color);
-            border-color: var(--highlight-color);
-            color: #fff;
+            background: var(--highlighter);
+            border-color: var(--highlighter);
+            color: var(--ink);
             font-weight: 600;
         }
 
         .archive-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
             gap: 22px;
         }
 
         .storylet {
             position: relative;
-            background: #fff;
-            border: 1px solid #e0e0e0;
-            border-radius: 6px;
-            padding: 20px 20px 20px 45px;
-            overflow: hidden;
-            transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 3px;
+            padding: 20px 20px 20px 50px;
+            transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
         }
         .storylet:hover {
             transform: translateY(-3px);
-            border-color: var(--highlight-color);
-            box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+            border-color: var(--rubric);
+            box-shadow: 0 8px 18px rgba(28, 30, 27, 0.08);
         }
 
         .storylet .tab {
             position: absolute;
             left: 0; top: 0; bottom: 0;
             width: 28px;
-            background: var(--highlight-color);
-            color: #fff;
+            background: var(--rubric);
+            color: var(--paper);
             writing-mode: vertical-rl;
-            transform: rotate(180deg);
-            font-family: var(--code-font);
+            font-family: var(--font-mono);
             font-size: 0.65rem;
             font-weight: 600;
             letter-spacing: .12em;
@@ -169,316 +218,356 @@
         }
 
         .storylet-date {
-            font-family: var(--code-font);
+            font-family: var(--font-mono);
             font-size: 0.75rem;
-            color: #777;
+            color: var(--ink-soft);
             margin-bottom: 6px;
         }
 
-        .storylet-title { 
-            font-family: var(--serif-font); 
-            font-size: 1.15rem; 
-            color: var(--accent-color); 
-            margin-bottom: 6px; 
-            line-height: 1.4;
-            font-weight: 700;
-        }
+        .storylet-title { margin-bottom: 6px; }
 
         .storylet-venue {
             font-style: italic;
             font-size: 0.88rem;
-            color: #555;
-            margin-bottom: 12px;
+            color: var(--ink-soft);
+            margin-bottom: 10px;
         }
 
-        .storylet-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+        .storylet-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
         .chip-tag {
-            font-family: var(--code-font);
+            font-family: var(--font-mono);
             font-size: 0.68rem;
-            color: var(--highlight-color);
-            background: #fdf2f1; /* Faint rust */
+            color: var(--thread);
+            background: rgba(47, 93, 98, 0.08);
             padding: 3px 8px;
-            border-radius: 15px;
+            border-radius: 999px;
         }
 
         .storylet-link {
-            font-family: var(--code-font);
+            font-family: var(--font-mono);
             font-size: 0.78rem;
-            font-weight: 600;
-            color: var(--accent-color);
-            border-bottom: 1px solid var(--accent-color);
-            padding-bottom: 2px;
+            font-weight: 500;
         }
-        .storylet-link:hover { color: var(--highlight-color); border-bottom-color: var(--highlight-color); }
 
-        /* --- EXPERIENCE / LISTS --- */
-        .timeline-item { margin-bottom: 25px; }
-        .timeline-item h3 { font-size: 1.1rem; margin-bottom: 5px; }
-        .timeline-item .date { margin-bottom: 8px; }
-        
+        /* --- TEACHING / EDUCATION (quiet zones) --- */
+        .timeline-item { margin-bottom: 26px; }
+        .timeline-item:last-child { margin-bottom: 0; }
+        .timeline-date {
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--rubric);
+            display: block;
+            margin-bottom: 4px;
+        }
+        .timeline-item p { color: var(--ink-soft); margin-top: 4px; }
+
+        .edu-list { list-style: none; }
+        .edu-list li {
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .edu-list li:last-child { border-bottom: none; }
+        .edu-degree { font-weight: 600; }
+        .edu-place { color: var(--ink-soft); font-size: 0.92rem; }
+
         /* --- FOOTER --- */
-        footer { text-align: center; padding: 40px 0; font-size: 0.8rem; color: #777; }
-        
-        /* --- MOBILE RESPONSIVE --- */
-        @media (max-width: 600px) {
-            h1 { font-size: 2rem; }
-            .container { padding: 0 15px; }
-            .top-nav { justify-content: center; margin-bottom: 10px; flex-wrap: wrap; gap: 15px; }
-            .top-nav a { margin: 0; }
+        footer {
+            text-align: center;
+            padding: 36px 0;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--ink-soft);
+        }
+
+        /* --- MOBILE --- */
+        @media (max-width: 640px) {
+            section { padding: 52px 0; }
+            .hero h1 { font-size: 2.2rem; }
+            .top-nav { justify-content: center; flex-wrap: wrap; gap: 14px; }
             .archive-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="container">
-            <nav class="top-nav">
+    <header class="site-header">
+        <div class="wrap">
+            <nav class="top-nav" aria-label="Primary">
                 <a href="#about">About</a>
-                <a href="#archive">Research & Talks</a>
-                <a href="https://www.github.com/jorlinjose/dh" target="_blank">GitHub <i class="fas fa-external-link-alt" style="font-size: 0.7rem;"></i></a>
-                <a href="https://blog.jorlin.in" target="_blank">Blog <i class="fas fa-external-link-alt" style="font-size: 0.7rem;"></i></a>
+                <a href="#archive">Archive</a>
+                <a href="#teaching">Teaching</a>
+                <a href="#education">Education</a>
+                <a href="https://blog.jorlin.in" target="_blank" rel="noopener">Blog ↗</a>
             </nav>
 
-            <img src="0058.jpg" alt="Jorlin Jose" class="profile-img">
-            
-            <h1>Jorlin Jose</h1>
-            
-            <div class="social-links">
-                <a href="mailto:jojorlinn@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/jorlinjose/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://orcid.org/0000-0003-4342-9133" target="_blank" title="ORCID"><i class="fab fa-orcid"></i></a>
-                <a href="https://www.researchgate.net/profile/Jorlin-Jose" target="_blank" title="ResearchGate"><i class="fab fa-researchgate"></i></a>
-                <a href="https://www.instagram.com/jo_jorlin/?hl=en" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <div class="hero">
+                <p class="eyebrow">Doctoral Researcher · IIST Thiruvananthapuram</p>
+                <img src="0058.jpg" alt="Portrait of Jorlin Jose" class="profile-img" width="140" height="140">
+                <h1>Jorlin Jose</h1>
+                <p class="hero-sub">Digital Humanities · Shakespeare Studies · Cultural Studies</p>
+
+                <div class="social-links" aria-label="Social and contact links">
+                    <a href="mailto:jojorlinn@gmail.com" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                    <a href="https://www.linkedin.com/in/jorlinjose/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://orcid.org/0000-0003-4342-9133" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="fab fa-orcid" aria-hidden="true"></i></a>
+                    <a href="https://www.researchgate.net/profile/Jorlin-Jose" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate"><i class="fab fa-researchgate" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/jo_jorlin/?hl=en" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                </div>
             </div>
         </div>
     </header>
 
-    <section id="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>I am a doctoral researcher at the Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram, Kerala. My academic pursuits reside at the crossroads of literature and digital technologies, with a particular focus on Shakespearean discourse in the context of contemporary digital culture.</p>
-            <br>
-            <p>My ongoing work integrates programming languages such as Python to curate texts, visualize data, and develop innovative digital frameworks and methodology for literary studies.</p>
-            <br>
-            <div>
-                <span class="tag">Digital Humanities</span>
-                <span class="tag">Shakespeare Studies</span>
-                <span class="tag">Cultural Studies</span> 
+    <main>
+        <section id="about">
+            <div class="wrap">
+                <p class="eyebrow">Bio</p>
+                <h2>About</h2>
+                <div class="about-text">
+                    <p>I am a doctoral researcher at the Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram, Kerala. My academic pursuits reside at the crossroads of literature and digital technologies, with a particular focus on Shakespearean discourse in the context of contemporary digital culture.</p>
+                    <p>My ongoing work integrates programming languages such as Python to curate texts, visualize data, and develop innovative digital frameworks and methodology for literary studies.</p>
+                </div>
+                <div class="tag-row">
+                    <span class="tag">Digital Humanities</span>
+                    <span class="tag">Shakespeare Studies</span>
+                    <span class="tag">Cultural Studies</span>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- MODULAR ARCHIVE SECTION -->
-    <section id="archive">
-        <div class="container">
-            <h2>Publications &amp; Talks</h2>
-
-            <div class="filters" role="group" aria-label="Filter the archive">
-                <button class="chip active" data-filter="all" type="button">All</button>
-                <button class="chip" data-filter="publication" type="button">Publications</button>
-                <button class="chip" data-filter="talk" type="button">Talks</button>
-                <button class="chip" data-filter="shakespeare" type="button">Shakespeare</button>
-                <button class="chip" data-filter="memes" type="button">Memes &amp; Paratexts</button>
-                <button class="chip" data-filter="theatre" type="button">Theatre &amp; Performance</button>
-                <button class="chip" data-filter="dh" type="button">Digital Humanities</button>
-            </div>
-
-            <div class="archive-grid">
-
-                <article class="storylet" data-tags="publication theatre dh">
-                    <span class="tab">Publication</span>
-                    <p class="storylet-date">2026</p>
-                    <h3 class="storylet-title">Digitally inflected avant-gardisms: reconfiguring performance and subversion in contemporary political theatre</h3>
-                    <p class="storylet-venue">International Journal of Performance Arts and Digital Media, pp. 1–19. Co-authored with Dr. Gigy J. Alex.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#theatre</span><span class="chip-tag">#dh</span></div>
-                    <a class="storylet-link" href="https://doi.org/10.1080/14794713.2026.2694170" target="_blank" rel="noopener">View DOI →</a>
-                </article>
-
-                <article class="storylet" data-tags="publication shakespeare theatre">
-                    <span class="tab">Publication</span>
-                    <p class="storylet-date">2026</p>
-                    <h3 class="storylet-title">Tempests from Kerala: Postcolonial Performance, Folk Ontology, and Shakespearean Rewriting</h3>
-                    <p class="storylet-venue">Shakespeare, pp. 1–23.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#shakespeare</span><span class="chip-tag">#theatre</span></div>
-                    <a class="storylet-link" href="https://doi.org/10.1080/17450918.2026.2682191" target="_blank" rel="noopener">View DOI →</a>
-                </article>
-
-                <article class="storylet" data-tags="talk dh">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Jul 4, 2026 · Invited Speaker</p>
-                    <h3 class="storylet-title">Critical AI Literacy and the Future of Humanities Research</h3>
-                    <p class="storylet-venue">Online Short Term Course – Smart Education and Research with AI, MMTTC, Kannur University.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
-                </article>
-
-                <article class="storylet" data-tags="talk shakespeare memes">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Jun 12, 2026 · Paper Presentation</p>
-                    <h3 class="storylet-title">Folios to Feed: Shakespearean Memes from India as Sites of Translocational Paratextuality</h3>
-                    <p class="storylet-venue">Asian Shakespeare Association (ASA) Biennial Conference, City University of Hong Kong.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#shakespeare</span><span class="chip-tag">#memes</span></div>
-                </article>
-
-                <article class="storylet" data-tags="talk dh">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Nov 27, 2025 · Panel Discussion</p>
-                    <h3 class="storylet-title">Doing Digital Humanities in India: Opportunities and Challenges</h3>
-                    <p class="storylet-venue">Digital Humanities in Practice: Tools, Methods, Applications (ANRF Sponsored Workshop), NIT Calicut.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
-                </article>
-
-                <article class="storylet" data-tags="talk dh">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Aug 29, 2025 · Keynote</p>
-                    <h3 class="storylet-title">From Reading to Rendering: Code Creator and Community in the Generative Turn</h3>
-                    <p class="storylet-venue">National Students Seminar on Digital Humanities, Reva University, Bengaluru.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
-                </article>
-
-                <article class="storylet" data-tags="talk memes">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Jul 11, 2025 · Paper Presentation</p>
-                    <h3 class="storylet-title">Wholesome Memes as Ambivalent Paratexts: Affect, Authenticity, and Algorithmic Commodification</h3>
-                    <p class="storylet-venue">International Conference on Embracing the Paradigm Shift, IIT Roorkee.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#memes</span></div>
-                </article>
-
-                <article class="storylet" data-tags="talk dh">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Jun 13, 2025 · Round-table</p>
-                    <h3 class="storylet-title">Early Career Voices in DH: Anxieties and Futures</h3>
-                    <p class="storylet-venue">National Conference on Code Culture and Critique, IIST Thiruvananthapuram.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
-                </article>
-
-                <article class="storylet" data-tags="publication dh">
-                    <span class="tab">Publication</span>
-                    <p class="storylet-date">2025</p>
-                    <h3 class="storylet-title">Theorising Identities in Digital Space: Filters, Avatars and Evolving Ludic Cultures</h3>
-                    <p class="storylet-venue">Digital Crossroads: Integrating Humanities, Science and Technology. Ed. 1, pp. 62–71.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
-                    <a class="storylet-link" href="https://doi.org/10.9734/bpi/mono/978-93-48859-10-5/CH6" target="_blank" rel="noopener">View DOI →</a>
-                </article>
-
-                <article class="storylet" data-tags="talk dh">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Jan 23, 2025 · Paper Presentation</p>
-                    <h3 class="storylet-title">Theorising Identities in Digital Space: Filters, Avatars and Evolving Ludic Cultures</h3>
-                    <p class="storylet-venue">International Conference on Digital Humanities 2025, VNR VJIET, Hyderabad.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
-                </article>
-
-                <article class="storylet" data-tags="talk shakespeare">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Jan 6, 2025 · Paper Presentation</p>
-                    <h3 class="storylet-title">Tempests from Kerala: Shakespeare in Indian Theatrical Tradition</h3>
-                    <p class="storylet-venue">International Conference on Keralan Shakespeares, Dayapuram Institute.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#shakespeare</span></div>
-                </article>
-
-                <article class="storylet" data-tags="talk memes">
-                    <span class="tab">Talk</span>
-                    <p class="storylet-date">Dec 11, 2024 · Paper Presentation</p>
-                    <h3 class="storylet-title">Memes and H-Pop: Exploring the New Folk in Digital Popular Culture</h3>
-                    <p class="storylet-venue">DHARTI Biennial Conference, IIT Jodhpur.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#memes</span></div>
-                </article>
-
-                <article class="storylet" data-tags="publication theatre">
-                    <span class="tab">Publication</span>
-                    <p class="storylet-date">2024</p>
-                    <h3 class="storylet-title">Examining Kerala's Theatrical Landscape: Tracing the Trajectory of Women Performers on Stage</h3>
-                    <p class="storylet-venue">Assonance, no. 24, pp. 71–78. Co-authored with Abhirami Jayaraj.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#theatre</span></div>
-                </article>
-
-                <article class="storylet" data-tags="publication theatre dh">
-                    <span class="tab">Publication</span>
-                    <p class="storylet-date">2022</p>
-                    <h3 class="storylet-title">Theatre and School Classrooms: A Study on Bringing Theatre as a Teaching Tool in the Classrooms of Kerala</h3>
-                    <p class="storylet-venue">Bhairavi, vol. 24, pp. 253–259. Co-authored with Abhirami Jayaraj.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#theatre</span><span class="chip-tag">#dh</span></div>
-                </article>
-
-                <article class="storylet" data-tags="publication shakespeare">
-                    <span class="tab">Publication</span>
-                    <p class="storylet-date">2020</p>
-                    <h3 class="storylet-title">Subaltern Tempests: Subverting the Canon to Voice the Margins</h3>
-                    <p class="storylet-venue">Studies in Indian Place Names, vol. 40, no. 50.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#shakespeare</span></div>
-                </article>
-
-                <article class="storylet" data-tags="publication theatre">
-                    <span class="tab">Publication</span>
-                    <p class="storylet-date">2020</p>
-                    <h3 class="storylet-title">Transdisciplinarity as a Protest in Talatum: Situating Circus in a Theatre Space</h3>
-                    <p class="storylet-venue">Navajyoti, International Journal of Multi-Disciplinary Research, vol. 5.</p>
-                    <div class="storylet-tags"><span class="chip-tag">#theatre</span></div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="experience">
-        <div class="container">
-            <h2>Teaching &amp; Experience</h2>
-            
-            <div class="timeline-item">
-                <span class="date">2025 - 2026</span>
-                <h3>Teaching Assistant</h3>
-                <p><strong>IIST Thiruvananthapuram (NPTEL SWAYAM)</strong><br>
-                Course: <a href="https://onlinecourses.nptel.ac.in/noc26_hs12/preview" target="_blank">Science Fiction Studies</a> by Dr. Gigy J Alex.</p>
-            </div>
-
-            <div class="timeline-item">
-                <span class="date">2021 - 2022</span>
-                <h3>Assistant Professor</h3>
-                <p><strong>Mary Matha College of Arts &amp; Science, Periyakulam, Tamil Nadu</strong><br>
-                Department of English.</p>
-            </div>
-        </div>
-    </section>
+        <section id="archive">
+            <div class="wrap">
+                <p class="eyebrow">Publications &amp; Talks</p>
     
-    <section id="education">
-        <div class="container">
-            <h2>Education</h2>
-            <ul>
-                <li><strong>PhD in Cultural Studies</strong> (Ongoing) - Indian Institute of Space Science and Technology (IIST)</li>
-                <li><strong>UGC NET in English</strong> - Qualified 2020, 2023, 2024</li>
-                <li><strong>MA English &amp; Comparative Literature</strong> - Central University of Kerala (2020)</li>
-                <li><strong>BA English Language &amp; Literature</strong> - St. Berchmans College (Autonomous), Mahatma Gandhi University (2018)</li>
-            </ul>
-        </div>
-    </section>
+                <div class="filters" role="group" aria-label="Filter the archive">
+                    <button class="chip active" data-filter="all" type="button">All</button>
+                    <button class="chip" data-filter="publication" type="button">Publications</button>
+                    <button class="chip" data-filter="talk" type="button">Talks</button>
+                    <button class="chip" data-filter="shakespeare" type="button">Shakespeare</button>
+                    <button class="chip" data-filter="memes" type="button">Memes &amp; Paratexts</button>
+                    <button class="chip" data-filter="theatre" type="button">Theatre &amp; Performance</button>
+                    <button class="chip" data-filter="dh" type="button">Digital Humanities</button>
+                </div>
+
+                <div class="archive-grid">
+
+                    <!-- Publications -->
+                    <article class="storylet" data-tags="publication theatre dh">
+                        <span class="tab">Publication</span>
+                        <p class="storylet-date">2026</p>
+                        <h3 class="storylet-title">Digitally inflected avant-gardisms: reconfiguring performance and subversion in contemporary political theatre</h3>
+                        <p class="storylet-venue">International Journal of Performance Arts and Digital Media, pp. 1–19. Co-authored with Dr. Gigy J. Alex.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#theatre</span><span class="chip-tag">#dh</span></div>
+                        <a class="storylet-link" href="https://doi.org/10.1080/14794713.2026.2694170" target="_blank" rel="noopener">View DOI →</a>
+                    </article>
+
+                    <article class="storylet" data-tags="publication shakespeare theatre">
+                        <span class="tab">Publication</span>
+                        <p class="storylet-date">2026</p>
+                        <h3 class="storylet-title">Tempests from Kerala: Postcolonial Performance, Folk Ontology, and Shakespearean Rewriting</h3>
+                        <p class="storylet-venue">Shakespeare, pp. 1–23.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#shakespeare</span><span class="chip-tag">#theatre</span></div>
+                        <a class="storylet-link" href="https://doi.org/10.1080/17450918.2026.2682191" target="_blank" rel="noopener">View DOI →</a>
+                    </article>
+
+                    <!-- Talks Sorted Reverse Chronologically -->
+                    <article class="storylet" data-tags="talk dh">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Sep 8, 2026 · Invited Speaker</p>
+                        <h3 class="storylet-title">Text, Data, and Code: An Introduction to Digital Humanities</h3>
+                        <p class="storylet-venue">National Seminar on "New Frontiers in the Humanities", St Berchmans College, Changanassery, Kerala.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk dh">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Jul 4, 2026 · Invited Speaker</p>
+                        <h3 class="storylet-title">Critical AI Literacy and the Future of Humanities Research</h3>
+                        <p class="storylet-venue">Online Short Term Course – Smart Education and Research with AI, MMTTC, Kannur University.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk shakespeare memes">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Jun 12, 2026 · Paper Presentation</p>
+                        <h3 class="storylet-title">Folios to Feed: Shakespearean Memes from India as Sites of Translocational Paratextuality</h3>
+                        <p class="storylet-venue">Asian Shakespeare Association (ASA) Biennial Conference, City University of Hong Kong.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#shakespeare</span><span class="chip-tag">#memes</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk dh">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Nov 27, 2025 · Panel Discussion</p>
+                        <h3 class="storylet-title">Doing Digital Humanities in India: Opportunities and Challenges</h3>
+                        <p class="storylet-venue">Digital Humanities in Practice: Tools, Methods, Applications (ANRF Sponsored Workshop), NIT Calicut.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk dh">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Aug 29, 2025 · Keynote</p>
+                        <h3 class="storylet-title">From Reading to Rendering: Code Creator and Community in the Generative Turn</h3>
+                        <p class="storylet-venue">National Students Seminar on Digital Humanities, Reva University, Bengaluru.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk memes">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Jul 11, 2025 · Paper Presentation</p>
+                        <h3 class="storylet-title">Wholesome Memes as Ambivalent Paratexts: Affect, Authenticity, and Algorithmic Commodification</h3>
+                        <p class="storylet-venue">International Conference on Embracing the Paradigm Shift, IIT Roorkee.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#memes</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk dh">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Jun 13, 2025 · Round-table</p>
+                        <h3 class="storylet-title">Early Career Voices in DH: Anxieties and Futures</h3>
+                        <p class="storylet-venue">National Conference on Code Culture and Critique, IIST Thiruvananthapuram.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
+                    </article>
+
+                    <!-- Earlier Publications & Talks -->
+                    <article class="storylet" data-tags="publication dh">
+                        <span class="tab">Publication</span>
+                        <p class="storylet-date">2025</p>
+                        <h3 class="storylet-title">Theorising Identities in Digital Space: Filters, Avatars and Evolving Ludic Cultures</h3>
+                        <p class="storylet-venue">Digital Crossroads: Integrating Humanities, Science and Technology. Ed. 1, pp. 62–71.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
+                        <a class="storylet-link" href="https://doi.org/10.9734/bpi/mono/978-93-48859-10-5/CH6" target="_blank" rel="noopener">View DOI →</a>
+                    </article>
+
+                    <article class="storylet" data-tags="talk dh">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Jan 23, 2025 · Paper Presentation</p>
+                        <h3 class="storylet-title">Theorising Identities in Digital Space: Filters, Avatars and Evolving Ludic Cultures</h3>
+                        <p class="storylet-venue">International Conference on Digital Humanities 2025, VNR VJIET, Hyderabad.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#dh</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk shakespeare">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Jan 6, 2025 · Paper Presentation</p>
+                        <h3 class="storylet-title">Tempests from Kerala: Shakespeare in Indian Theatrical Tradition</h3>
+                        <p class="storylet-venue">International Conference on Keralan Shakespeares, Dayapuram Institute.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#shakespeare</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="talk memes">
+                        <span class="tab">Talk</span>
+                        <p class="storylet-date">Dec 11, 2024 · Paper Presentation</p>
+                        <h3 class="storylet-title">Memes and H-Pop: Exploring the New Folk in Digital Popular Culture</h3>
+                        <p class="storylet-venue">DHARTI Biennial Conference, IIT Jodhpur.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#memes</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="publication theatre">
+                        <span class="tab">Publication</span>
+                        <p class="storylet-date">2024</p>
+                        <h3 class="storylet-title">Examining Kerala's Theatrical Landscape: Tracing the Trajectory of Women Performers on Stage</h3>
+                        <p class="storylet-venue">Assonance, no. 24, pp. 71–78. Co-authored with Abhirami Jayaraj.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#theatre</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="publication theatre dh">
+                        <span class="tab">Publication</span>
+                        <p class="storylet-date">2022</p>
+                        <h3 class="storylet-title">Theatre and School Classrooms: A Study on Bringing Theatre as a Teaching Tool in the Classrooms of Kerala</h3>
+                        <p class="storylet-venue">Bhairavi, vol. 24, pp. 253–259. Co-authored with Abhirami Jayaraj.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#theatre</span><span class="chip-tag">#dh</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="publication shakespeare">
+                        <span class="tab">Publication</span>
+                        <p class="storylet-date">2020</p>
+                        <h3 class="storylet-title">Subaltern Tempests: Subverting the Canon to Voice the Margins</h3>
+                        <p class="storylet-venue">Studies in Indian Place Names, vol. 40, no. 50.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#shakespeare</span></div>
+                    </article>
+
+                    <article class="storylet" data-tags="publication theatre">
+                        <span class="tab">Publication</span>
+                        <p class="storylet-date">2020</p>
+                        <h3 class="storylet-title">Transdisciplinarity as a Protest in Talatum: Situating Circus in a Theatre Space</h3>
+                        <p class="storylet-venue">Navajyoti, International Journal of Multi-Disciplinary Research, vol. 5.</p>
+                        <div class="storylet-tags"><span class="chip-tag">#theatre</span></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="teaching">
+            <div class="wrap">
+                <p class="eyebrow">Experience</p>
+                <h2>Teaching &amp; Experience</h2>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2025 – 2026 · Teaching Assistant</span>
+                    <h3>IIST Thiruvananthapuram (NPTEL SWAYAM)</h3>
+                    <p>Course: <a href="https://onlinecourses.nptel.ac.in/noc26_hs12/preview" target="_blank" rel="noopener">Science Fiction Studies</a> by Dr. Gigy J Alex.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2021 – 2022 · Assistant Professor</span>
+                    <h3>Mary Matha College of Arts &amp; Science, Periyakulam, Tamil Nadu</h3>
+                    <p>Department of English.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="wrap">
+                <p class="eyebrow">Credentials</p>
+                <h2>Education</h2>
+                <ul class="edu-list">
+                    <li>
+                        <span class="edu-degree">PhD in Cultural Studies (Ongoing)</span>
+                        <span class="edu-place">Indian Institute of Space Science and Technology (IIST)</span>
+                    </li>
+                    <li>
+                        <span class="edu-degree">UGC NET in English</span>
+                        <span class="edu-place">Qualified 2020, 2023, 2024</span>
+                    </li>
+                    <li>
+                        <span class="edu-degree">MA English &amp; Comparative Literature</span>
+                        <span class="edu-place">Central University of Kerala (2020)</span>
+                    </li>
+                    <li>
+                        <span class="edu-degree">BA English Language &amp; Literature</span>
+                        <span class="edu-place">St. Berchmans College (Autonomous), Mahatma Gandhi University (2018)</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 Jorlin</p>
+        <p>&copy; 2026 Jorlin Jose</p>
     </footer>
 
-    <!-- FILTERING SCRIPT -->
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const chips = document.querySelectorAll('.chip');
-            const cards = document.querySelectorAll('.storylet');
+        (function () {
+            var chips = document.querySelectorAll('.chip');
+            var cards = document.querySelectorAll('.storylet');
 
-            chips.forEach(chip => {
+            chips.forEach(function (chip) {
                 chip.addEventListener('click', function () {
-                    // Update active styling
-                    chips.forEach(c => c.classList.remove('active'));
-                    this.classList.add('active');
+                    chips.forEach(function (c) { c.classList.remove('active'); });
+                    chip.classList.add('active');
 
-                    // Filter cards
-                    const filter = this.getAttribute('data-filter');
-                    cards.forEach(card => {
-                        const tags = card.getAttribute('data-tags').split(' ');
-                        const show = (filter === 'all' || tags.includes(filter));
+                    var filter = chip.getAttribute('data-filter');
+                    cards.forEach(function (card) {
+                        var tags = card.getAttribute('data-tags').split(' ');
+                        var show = (filter === 'all' || tags.indexOf(filter) !== -1);
                         card.style.display = show ? '' : 'none';
                     });
                 });
             });
-        });
+        })();
     </script>
 
 </body>
